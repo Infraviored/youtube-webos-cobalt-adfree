@@ -1,0 +1,14 @@
+--- a/starboard/linux/shared/BUILD.gn
++++ b/starboard/linux/shared/BUILD.gn
+@@ -421,6 +421,11 @@
+       "//starboard/shared/stub/microphone_open.cc",
+       "//starboard/shared/stub/microphone_read.cc",
+     ]
++
++    # webOS supplies TV device type instead of the Linux desktop default.
++    sources -= [
++      "//starboard/linux/shared/system_get_device_type.cc",
++    ]
+   }
+ 
+   sources += common_player_sources

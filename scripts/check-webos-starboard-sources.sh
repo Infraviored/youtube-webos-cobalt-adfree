@@ -42,6 +42,8 @@ for source in \
   application_sdl.cc \
   main.cc \
   player_set_bounds.cc \
+  system_get_device_type.cc \
+  system_get_property.cc \
   window_create.cc \
   window_destroy.cc \
   window_get_platform_handle.cc \
