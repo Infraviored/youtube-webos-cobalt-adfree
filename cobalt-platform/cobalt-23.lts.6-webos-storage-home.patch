@@ -1,0 +1,12 @@
+--- a/starboard/linux/shared/BUILD.gn	2026-12-04 11:10:10.038157495 +0100
++++ b/starboard/linux/shared/BUILD.gn	2026-12-04 11:10:10.045971772 +0100
+@@ -426,6 +426,9 @@
+     sources -= [
+       "//starboard/linux/shared/system_get_device_type.cc",
+     ]
++
++    # webOS supplies a storage home that the jailed app user can write.
++    sources -= [ "//starboard/shared/linux/get_home_directory.cc" ]
+   }
+ 
+   sources += common_player_sources
